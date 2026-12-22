@@ -222,6 +222,17 @@ app.get("/test/ua", (req, res) => {
 // Start server
 const port = process.env.PORT || 10000;
 
+//radware cert challange
+app.get(
+  "/.well-known/acme-challenge/2SAMpivq3wfHOQ92gwotlChzmo5YN0vYSKTDPBCW58E",
+  (req, res) => {
+    res
+      .type("text/plain")
+      .send(
+        "2SAMpivq3wfHOQ92gwotlChzmo5YN0vYSKTDPBCW58E.T8LraeNiiB8tP7n2qn8Jyr0neX-sHDtJsTT-VOQQgGs"
+      );
+  }
+);
 app.listen(port, "0.0.0.0", () => {
   console.log("CWAF Test App running on port " + port);
 });
