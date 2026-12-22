@@ -1,0 +1,12 @@
+{
+  "name": "cwaf-test-app",
+  "version": "1.0.0",
+  "description": "Vishal Radware CWAF testing application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
